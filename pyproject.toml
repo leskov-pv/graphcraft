@@ -4,11 +4,11 @@ build-backend = "hatchling.build"
 
 [project]
 name = "graphcraft"
-version = "0.00"
+version = "0.0.1"
 description = "Платформа автоматизации инженерных и научных вычислений"
 readme = "README.md"
 requires-python = ">=3.13"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 authors = [
     { name = "leskov-pv", email = "leskovpv@gmail.com" }
 ]
@@ -56,7 +56,7 @@ ignore = [
 ]
 
 [tool.ruff.lint.isort]
-known-first-party = ["unisoft"]
+known-first-party = ["graphcraft"]
 combine-as-imports = true # Склеивает import a, b в аккуратные группы
 # section-order = ["future", "standard-library", "third-party", "first-party", "local-folder"]
 
