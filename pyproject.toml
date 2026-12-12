@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "graphcraft"
-version = "0.0.1"
+version = "0.0.2"
 description = "Платформа автоматизации инженерных и научных вычислений"
 readme = "README.md"
 requires-python = ">=3.13"
