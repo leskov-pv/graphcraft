@@ -103,6 +103,6 @@ pip install "graphcraft[all]"
 ## 📄 Лицензия и контакты
 
 * **Лицензия:** [GNU Lesser General Public License v2.1 (LGPL-2.1)](LICENSE) — ядро платформы остаётся открытым, при этом прикладные и коммерческие утилиты, подключающие `graphcraft` как библиотеку, могут распространяться под собственной лицензией.
-* **Автор и архитектор:** Пётр Лесков (`leskov-pv`) — [Leskov@uniscan.biz](mailto:Leskov@uniscan.biz)
+* **Автор и архитектор:** Пётр Лесков (`leskov-pv`) — [LeskovPV@gmail.com](mailto:LeskovPV@gmail.com)
 
 <div align="right">🄯 2026</div>
